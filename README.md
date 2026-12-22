@@ -1,6 +1,6 @@
-# Céline Harbane — Développeuse Fullstack & Spécialiste IA/Automation
+# Céline Harbane — Consultante IA, digital et e-commerce
 
-> 10 ans d'expérience e-commerce · Freelance full remote · Oise (60)
+> 15 ans d'accompagnement de boutiques en ligne clientes · 100 % à distance · [harbane-conseil.fr](https://www.harbane-conseil.fr/)
 
 ---
 
@@ -43,13 +43,14 @@ Je conçois des **applications web et SaaS** intégrant l'IA et l'automation pou
 
 - 📦 **39 projets livrés** sur Codeur.com · note **4.79/5**
 - 🎓 Certification **AFCI Développeuse Web & Application** — décembre 2025
-- 🏗️ 10 ans d'expérience **Shopify, WooCommerce, PrestaShop**
+- 🏗️ 15 ans d'accompagnement de boutiques clientes **Shopify, WooCommerce, PrestaShop**
 - 🤝 Disponible en **portage salarial** ou mission directe
 
 ---
 
 ## Me contacter
-https://www.harbane-conseil.fr/
-[![Site](https://img.shields.io/badge/Site_web-celineharbane.dev-black?style=flat)](https://site-pro-ivory.vercel.app)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/celineharbane)
+- 🌐 Site : [harbane-conseil.fr](https://www.harbane-conseil.fr/)
+- 🔎 [Analyse gratuite de votre site](https://www.harbane-conseil.fr/#analyse-gratuite) : une note sur 100 et 3 priorités
+- 📚 [Blog : e-commerce, référencement et IA](https://www.harbane-conseil.fr/blog/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/celineharbane/) · 📷 [Instagram](https://www.instagram.com/harbane.conseil/)
